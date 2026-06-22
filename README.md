@@ -6,6 +6,10 @@ Magic Hand Tracker is an interactive Python application that uses MediaPipe and 
 
 ## 🎥 Demo Video
 
+
+https://github.com/user-attachments/assets/322a406b-3d0b-4338-bccb-3296c8f7bed0
+
+
 ---
 
 ## 🚀 Features
